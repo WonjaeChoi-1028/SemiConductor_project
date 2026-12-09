@@ -1,1 +1,27 @@
+#include <iostream>
+#include <bitset>
+#include <string>
 
+using namespace std;
+
+int main()
+{
+    //bitset 선언, 총 32개의 비트를 의미
+    bitset<32> bit;
+    cout << "선언 후: " << bit << '\n';
+    cout << "---------------------------\n";
+
+    //1인 비트의 개수를 반환한다
+    cout << "bit.count() : " << bit.count() << '\n';
+    cout << "---------------------------\n";
+
+    //비트를 string으로 변환한다
+    string str = bit.to_string();
+    str.append(" <- string임");
+    cout << str << '\n';
+
+    //비트를 숫자로 변환
+    cout << "bit.to_ulong() : " << bit.to_ullong() << '\n';
+
+    return 0;
+}
