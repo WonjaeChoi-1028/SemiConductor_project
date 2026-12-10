@@ -1,7 +1,7 @@
 CC      = gcc
 CFLAGS  = -Wall -Wextra -O2
 TARGET  = diag_engine
-SRC     = src/diag_engine.c
+DEVELOP     = Develop/diag_engine.c
 
 all: $(TARGET)
 
